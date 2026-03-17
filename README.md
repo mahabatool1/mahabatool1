@@ -1,6 +1,6 @@
 # Hi 👋, I'm Maha Batool
 
-🎓 **BS Computer Science Student**(2024 to 2028) | Aspiring **AI Developer**  
+🎓 **BS Computer Science Student**(2024 to 2028) | Aspiring **AI and ML Developer**  
 💻 Learning Python and AI  
 
 ---
